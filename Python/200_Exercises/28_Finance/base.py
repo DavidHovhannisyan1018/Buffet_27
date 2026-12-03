@@ -9,3 +9,5 @@ info = stock.info
 print(info["longName"])
 print(info["website"])
 print("GOOGL Current Price:", current_price)
+
+thislist=[RBLX]
